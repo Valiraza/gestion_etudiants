@@ -1,0 +1,4 @@
+streamlit>=1.36
+pymongo>=4.7
+dnspython>=2.6
+pandas>=2.2
